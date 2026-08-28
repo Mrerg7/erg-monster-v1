@@ -2,7 +2,7 @@
 name = "erg-monster-v1"
 compatibility_date = "2026-08-11"
 main = "src/worker.ts"
-workers_dev = true
+workers_dev = false
 
 [assets]
 directory = "./dist"
